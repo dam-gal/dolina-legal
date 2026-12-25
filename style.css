@@ -33,3 +33,4 @@ dl.kv{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px}dl.kv dt{c
 footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
 footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
 @media (max-width:30rem){h1{font-size:1.4rem}}
+.lic{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.78rem;line-height:1.45;margin:.6em 0}
